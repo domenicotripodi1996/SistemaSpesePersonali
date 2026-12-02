@@ -18,7 +18,7 @@ Le principali funzionalità sono:
 
 - Linguaggio: Python.
 - Database: SQLite.
-- Interprete: Python 3.14.
+- Versione compatibile: Python 3.10 o successiva.
 - Librerie standard:
   - `sqlite3` per la gestione del database.
   - `datetime` per la gestione e il controllo delle date.
